@@ -52,7 +52,7 @@
     custom.butler
     custom.denon-control
     # custom.gitpulsar
-    # custom.gtk-meshtastic-client
+    custom.gtk-meshtastic-client
     custom.letters
     custom.manuals
     custom.netsleuth
@@ -67,6 +67,7 @@
     # custom.swiftynotes
     custom.toolblex
     custom.usbguard-gnome
+    cutter
     darktable
     davinci-resolve
     ddrescue
@@ -150,13 +151,12 @@
     nrfconnect-bluetooth-low-energy
     nvramtool
     onioncircuits
-    # onionshare-gui
-    # opendrop
+    onionshare-gui
     openloco
     openra
     openrct2
     openrisk
-    # openrw
+    openrw
     openswitcher
     orbvis
     pavucontrol
@@ -176,6 +176,7 @@
     qdirstat
     qjournalctl
     qt5.qtwayland
+    reqable
     # qradiolink
     rmview
     rpi-imager
@@ -193,13 +194,12 @@
     sway-launcher-desktop
     synology-drive-client
     the-powder-toy
-    # thonny
+    thonny
     tpmmanager
     transmission-remote-gtk
     tremotesf
     turtle
     typesetter
-    # cutter
     uefitool
     ulauncher
     usbview
