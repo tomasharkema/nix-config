@@ -305,7 +305,7 @@ in {
           # ipmicfg
           # libguestfs-with-appliance
           libsmbios
-          refind
+          # refind
           spectre-meltdown-checker
           # meshtastic
           # micropython
