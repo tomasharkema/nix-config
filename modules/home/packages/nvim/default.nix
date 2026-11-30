@@ -16,7 +16,7 @@
 
       nixvim = {
         enable = true;
-        # enableMan = true;
+        enableMan = true;
 
         # nixpkgs.hostPlatform = pkgs.stdenv.hostPlatform.system;
         nixpkgs.useGlobalPackages = true;
@@ -98,11 +98,11 @@
 
                 autostart = true;
                 settings = {
-                  nixpkgs = {
-                    expr =
-                      # "import (builtins.getFlake \"/home/tomas/Developer/nix-config\").inputs.nixpkgs { }";
-                      "import <nixpkgs> { }";
-                  };
+                  # nixpkgs = {
+                  # expr =
+                  # "import (builtins.getFlake \"/home/tomas/Developer/nix-config\").inputs.nixpkgs { }";
+                  # "import <nixpkgs> { }";
+                  # };
                   formatting = {
                     command = ["alejandra"];
                   };
