@@ -127,7 +127,10 @@
         # intel.enable = true;
         nvme.enable = true;
         tpm.enable = true;
-        secure-boot.enable = true;
+        secure-boot = {
+          enable = true;
+          measuredBoot = false;
+        };
         remote-unlock.enable = true;
         monitor.enable = true;
         disable-sleep.enable = true;
@@ -222,12 +225,12 @@
       #   options netconsole netconsole="6665@/br0,6666@192.168.0.100/f4:92:bf:82:01:f6"
       # '';
       # initrd.kernelModules = ["iTCO_wdt"];
-      recovery = {
-        enable = true;
-        install = true;
-        sign = true;
-        netboot.enable = true;
-      };
+      # recovery = {
+      #   enable = true;
+      #   install = true;
+      #   sign = true;
+      #   netboot.enable = true;
+      # };
     };
   };
 }
