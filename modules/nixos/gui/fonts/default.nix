@@ -92,8 +92,8 @@
           dina-font
           encode-sans
           exult
-          fairfax
-          fairfax-hd
+          # fairfax
+          # fairfax-hd
           fira-code
           fira-code-symbols
           font-awesome
