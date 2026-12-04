@@ -276,6 +276,7 @@ in {
     apps = {
       ipa.enable = lib.mkDefault true;
       atop.enable = lib.mkDefault true;
+      cockpit.enable = lib.mkDefault true;
     };
 
     users.groups = let

@@ -439,6 +439,7 @@
       url = "github:Hovirix/neix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
     # treefmt-nix = {
     #   url = "github:numtide/treefmt-nix";
     #   inputs = {
@@ -620,7 +621,7 @@
     };
 
     nixos-06cb-009a-fingerprint-sensor = {
-      url = "github:tomasharkema/nixos-06cb-009a-fingerprint-sensor/25.05";
+      url = "github:viktor-grunwaldt/t480-fingerprint-nixos";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

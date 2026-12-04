@@ -152,11 +152,11 @@
 
       gpsd.enable = true;
 
-      # "06cb-009a-fingerprint-sensor" = {
-      #   enable = true;
-      #   backend = "python-validity";
-      #   calib-data-file = ./calib-data.bin;
-      # };
+      "06cb-009a-fingerprint-sensor" = {
+        enable = true;
+        #   backend = "python-validity";
+        calib-data-file = ./calib-data.bin;
+      };
 
       # switcherooControl.enable = true;
 

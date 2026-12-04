@@ -12,7 +12,7 @@
     sha256 = "1vvhcbd2dai2rysk90iq8lf26j2r8mi1hf4arhclb797w5pzmy60";
   };
 
-  thinkpad-bat-rules = pkgs.stdenv.mkDerivation rec {
+  thinkpad-bat-rules = pkgs.stdenvNoCC.mkDerivation rec {
     pname = "thinkpad-thresholds-udev";
     version = "main";
 
@@ -49,7 +49,7 @@ in {
   imports = with inputs; [
     # nixos-06cb-009a-fingerprint-sensor.nixosModules.open-fprintd
     # nixos-06cb-009a-fingerprint-sensor.nixosModules.python-validity
-    # nixos-06cb-009a-fingerprint-sensor.nixosModules."06cb-009a-fingerprint-sensor"
+    nixos-06cb-009a-fingerprint-sensor.nixosModules."06cb-009a-fingerprint-sensor"
   ];
 
   # disabledModules = ["services/security/fprintd.nix"];
@@ -59,30 +59,17 @@ in {
 
     environment = {
       etc."tod/nz3gf07w.exe".source = tod-firmware;
-
-      systemPackages = with pkgs; [
-        modem-manager-gui
-        libmbim
-        libqmi
-
-        # custom.lenovo-wwan-unlock
-        # sgx-psw
-      ];
     };
+
     hardware.trackpoint.enable = true;
 
     systemd = {
       packages = [
-        # pkgs.modemmanager
         # pkgs.custom.lenovo-wwan-unlock
       ];
-      services = {
-        #open-fprintd-resume.enable = true;
-        #open-fprintd-suspend.enable = true;
-      };
 
       services = {
-        print-restart = lib.mkIf false {
+        print-restart = {
           after = [
             "hibernate.target"
             "hybrid-sleep.target"
@@ -104,17 +91,17 @@ in {
     };
 
     services = {
-      # "06cb-009a-fingerprint-sensor" = {
-      #   enable = true;
-      #   backend = lib.mkDefault "python3-validity";
-      # backend = "libfprint-tod";
-      # calib-data-file = ./calib-data.bin;
-      # };
+      "06cb-009a-fingerprint-sensor" = {
+        enable = true;
+        #   backend = lib.mkDefault "python3-validity";
+        backend = "libfprint-tod";
+        # calib-data-file = ./calib-data.bin;
+      };
 
       # tp-auto-kbbl.enable := true;
       # thinkfan.enable = true;
       # fprintd = {
-      #   enable = lib.mkForce true;
+      # enable = lib.mkForce true;
       #   package = pkgs.fprintd-tod.overrideAttrs (old: {
       #     dontStrip = true;
       #   });
@@ -145,7 +132,6 @@ in {
         '';
 
         packages = [
-          # pkgs.modemmanager
           thinkpad-bat-rules
         ];
       };

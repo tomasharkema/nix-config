@@ -90,11 +90,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796396103,
-        "narHash": "sha256-gORNKf+hSzSvlRwJCXwv9oum1SJqfD3WaBgOv6b8Bcs=",
+        "lastModified": 1796404688,
+        "narHash": "sha256-HzueyTaQ1wWoeB2qxEHc+RpfRRnBQchpFHZpGPBdyrE=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "4eb0b2f5e7ce2d8e22736bb5451e2214235be5a1",
+        "rev": "6d43764afc3f20a4791857efaf106da62294173d",
         "type": "github"
       },
       "original": {
@@ -200,11 +200,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796399641,
-        "narHash": "sha256-qlLcekweRNQokEzHzzGi2c6GioF5ERdviHpejWG9MzU=",
+        "lastModified": 1796404439,
+        "narHash": "sha256-wIq2OjiwpRHVaKFsZjvA1mtnTYifk6OTZTzHvluLMew=",
         "owner": "AvengeMedia",
         "repo": "DankMaterialShell",
-        "rev": "81bcab5f5a0f8f8bcad414bacb256d3658b5e5bc",
+        "rev": "02889e6ec6ebc8cde80d1697d975ebf44b566542",
         "type": "github"
       },
       "original": {
@@ -1221,17 +1221,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1753834907,
-        "narHash": "sha256-QdoypcRYCjsbCTQc835yIlW254pQIxmsTH5SojTx98g=",
-        "owner": "tomasharkema",
-        "repo": "nixos-06cb-009a-fingerprint-sensor",
-        "rev": "9eb49c56774b451c484b90567d9b3da4ab60c1a1",
+        "lastModified": 1786823131,
+        "narHash": "sha256-V6dx5MpqZZaTWZN0Y77yLMR4/aKaLmoRaFq8Vps6OR8=",
+        "owner": "viktor-grunwaldt",
+        "repo": "t480-fingerprint-nixos",
+        "rev": "74f9899daf4a272160a9190fa5c72dfbe6c7fb57",
         "type": "github"
       },
       "original": {
-        "owner": "tomasharkema",
-        "ref": "25.05",
-        "repo": "nixos-06cb-009a-fingerprint-sensor",
+        "owner": "viktor-grunwaldt",
+        "repo": "t480-fingerprint-nixos",
         "type": "github"
       }
     },
@@ -1648,11 +1647,11 @@
         "systems": "systems_7"
       },
       "locked": {
-        "lastModified": 1795923807,
-        "narHash": "sha256-B1rGEw8b1SYe4JnplHpkrnlOv9Q6IXW6xItifu+HcSI=",
+        "lastModified": 1796408494,
+        "narHash": "sha256-A0k/wQ7Rq4AQ3YxwCdz0nasyIOMoGt2IWGNbfHYUyvY=",
         "owner": "1Password",
         "repo": "shell-plugins",
-        "rev": "3c288c82e1cf61be46aaf08c2ba032f220efa87c",
+        "rev": "d0439ace2545ba0da70c141b5d202fec5d8f8f89",
         "type": "github"
       },
       "original": {

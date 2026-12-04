@@ -3,8 +3,14 @@
   pkgs,
   config,
   ...
-}: {
-  config = {
+}: let
+  cfg = config.apps.cockpit;
+in {
+  options.apps.cockpit = {
+    enable = lib.mkEnableOption "cockpit";
+  };
+
+  config = lib.mkIf cfg.enable {
     environment = {
       pathsToLink = ["/libexec"];
     };

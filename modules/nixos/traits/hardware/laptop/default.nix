@@ -39,7 +39,10 @@ in {
       };
     };
 
-    apps.netdata.enable = lib.mkForce false;
+    apps = {
+      netdata.enable = lib.mkForce false;
+      cockpit.enable = false;
+    };
 
     services = {
       # synergy.server = {
