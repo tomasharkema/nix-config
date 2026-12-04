@@ -36,13 +36,13 @@
 in
   mkSwiftPackage rec {
     pname = "swiftynotes";
-    version = "1.3.0";
+    version = "1.6.0";
 
     src = fetchFromGitHub {
       owner = "makoni";
       repo = "swifty-notes-gtk";
       rev = "${version}";
-      hash = "sha256-ZAbqbj7xY2GLqkPDhilKSgi4hBm93etcoHn+YYyWNdI=";
+      hash = "sha256-FXN1fwrbKUgzu94UYS+GZJpg7f21fLfLt7s9TLNm2ac=";
     };
 
     swift = swiftix.packages.${stdenv.hostPlatform.system}.latest;
