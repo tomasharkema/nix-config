@@ -65,7 +65,7 @@ in
 
     nativeBuildInputs = [
       autoPatchelfHook
-      copyDesktopItems
+      # copyDesktopItems
     ];
 
     buildInputs = [
