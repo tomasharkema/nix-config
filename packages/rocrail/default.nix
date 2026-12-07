@@ -23,34 +23,45 @@
   makeDesktopItem,
 }: let
   isIntel = stdenvNoCC.hostPlatform.isx86_64;
-  archName =
+  version = "7620";
+  versions = {
+    x86_64 = {
+      url = "https://www.rocrail-wiki.net/rocrail-snapshot/history/Rocrail-${version}-debian11-i64.zip";
+      sha256 = "sha256-9oBkMqi/y4hIPag4MCxCN8LomB6BaatnS8SZ8QGEzmQ=";
+    };
+    aarch64 = {
+      url = "https://www.rocrail-wiki.net/rocrail-snapshot/history/Rocrail-${version}-debian11-ARM64.zip";
+      sha256 = "";
+    };
+  };
+  forArch =
     if isIntel
-    then "i64"
-    else "ARM64";
+    then versions.x86_64
+    else versions.aarch64;
 
   desktopItem = makeDesktopItem {
     name = "rocview";
     desktopName = "Rocview";
     comment = "Rocrail - Innovative Model Railroad Control System";
-    exec = "rocview %U";
-    icon = "rocrail.png";
+    exec = "${placeholder "out"}/bin/rocview -sp ${placeholder "out"}/bin %U";
+    icon = "${placeholder "out"}/rocrail.png";
     categories = ["Application"];
+    path = "${placeholder "out"}";
   };
 in
   stdenvNoCC.mkDerivation (finalAttrs: {
     pname = "rocrail";
-    version = "7541";
+    version = version;
 
     src = fetchzip {
-      url = "https://www.rocrail-wiki.net/rocrail-snapshot/history/Rocrail-${finalAttrs.version}-debian11-${archName}.zip";
-      sha256 =
-        if isIntel
-        then "sha256-U79m1HICwxyDXRJgPmAFyHQEQX/vIfIwLU45lIFvneE="
-        else "";
+      url = forArch.url;
+      sha256 = forArch.sha256;
       stripRoot = false;
     };
 
-    desktopItems = [desktopItem];
+    desktopItems = [
+      desktopItem
+    ];
 
     nativeBuildInputs = [
       autoPatchelfHook
@@ -78,8 +89,8 @@ in
     ];
 
     postInstall = ''
-      ls -la .
-      mkdir -p $out/bin $out/lib
+      # ls -la .
+      mkdir -p $out/bin $out/lib $out/share/applications
       cp -av . $out
 
       for file in `find $out/bin -name "*.so"`; do
@@ -87,5 +98,9 @@ in
         dest="$out/lib/$filename"
         ln -s $file $dest
       done
+
+      cp ${desktopItem}/share/applications/* $out/share/applications/
+      substituteInPlace $out/share/applications/*.desktop \
+        --replace-fail "${desktopItem}" "$out"
     '';
   })
