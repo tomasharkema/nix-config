@@ -41,6 +41,7 @@
       #zabbix.proxy.enable = true;
       usbguard.enable = false;
     };
+
     services = {
       # hypervisor.enable = true;
       # "nix-private-cache".enable = true;
@@ -49,7 +50,7 @@
       # remote-builders.client.enable = true;
       # blueman.enable = true;
       lldpd.enable = true;
-
+      home-assistant.enable = true;
       # netbootxyz.enable = true;
 
       prometheus.exporters = {
