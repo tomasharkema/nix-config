@@ -18,7 +18,6 @@ in {
 
         agePlugins = with pkgs; [
           age-plugin-1p
-          age-plugin-tpm
           age-plugin-yubikey
           # age-plugin-se
           # age-plugin-fido2-hmac
@@ -47,7 +46,6 @@ in {
 
     environment.systemPackages = with pkgs; [
       age-plugin-1p
-      age-plugin-tpm
       age-plugin-yubikey
     ];
 

@@ -52,7 +52,6 @@ in {
 
     environment.systemPackages = with pkgs; [
       age-plugin-1p
-      # age-plugin-tpm
       age-plugin-yubikey
     ];
   };

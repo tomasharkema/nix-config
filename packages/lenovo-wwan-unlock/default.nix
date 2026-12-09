@@ -7,7 +7,7 @@
   openssl,
   pciutils,
   libmbim,
-  libz,
+  zlib,
   libgcc,
   bash,
 }:
@@ -32,7 +32,7 @@ stdenv.mkDerivation rec {
     openssl
     pciutils
     libmbim
-    libz
+    zlib
     libgcc
     stdenv.cc.cc.lib
     bash

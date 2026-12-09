@@ -17,7 +17,7 @@
   libwebp,
   libx11,
   libxkbcommon,
-  libz,
+  zlib,
   pango,
   copyDesktopItems,
   makeDesktopItem,
@@ -84,7 +84,7 @@ in
       libwebp.out
       libx11.out
       libxkbcommon.out
-      libz.out
+      zlib.out
       pango.out
     ];
 

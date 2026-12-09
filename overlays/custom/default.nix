@@ -140,7 +140,7 @@ in rec {
   #   enableCuda = true;
   #   enableCudnn = true;
   # };
-  sdrangel = checkUpdatedUpsteam prev.sdrangel "7.27.2" prev.sdrangel.overrideAttrs ({
+  sdrangel = checkUpdatedUpsteam prev.sdrangel "8.1.0" prev.sdrangel.overrideAttrs ({
     buildInputs,
     cmakeFlags,
     NIX_CFLAGS_COMPILE ? "",

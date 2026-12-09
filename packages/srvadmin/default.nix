@@ -5,7 +5,7 @@
   fetchurl,
   autoPatchelfHook,
   tree,
-  libz,
+  zlib,
   libxml2,
   ncurses,
   linux-pam,
@@ -47,7 +47,7 @@ stdenv.mkDerivation {
 
   buildInputs = [
     tree
-    libz
+    zlib
     libxml2
     ncurses
     linux-pam
