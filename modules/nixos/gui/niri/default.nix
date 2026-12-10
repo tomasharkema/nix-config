@@ -217,7 +217,12 @@ in {
             };
             prefer-no-csd = true;
 
-            gestures.hot-corners = null;
+            gestures.hot-corners = {
+              top-left = false;
+              top-right = false;
+              bottom-left = false;
+              bottom-right = false;
+            };
 
             cursor = {
               hide-when-typing = true;
