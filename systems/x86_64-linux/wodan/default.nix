@@ -320,11 +320,6 @@
       #   netboot.enable = true;
       # };
 
-      extraModulePackages = with config.boot.kernelPackages; [
-        it87
-        # turbostat
-      ];
-
       kernelModules = [
         "it87"
         "i2c-dev"
