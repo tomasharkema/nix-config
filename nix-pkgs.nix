@@ -33,8 +33,8 @@
         gcc-arm-embedded
         ggh
         manix
-        # mitmproxy
-        # mqttui
+        mitmproxy
+        mqttui
         nerd-font-patcher
         nil
         nix-bisect
@@ -58,7 +58,7 @@
         nixos-option
         nixos-shell
         nixpkgs-lint
-        # nox
+        nox
         nurl
         picotool
         platformio-core

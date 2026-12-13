@@ -28,6 +28,7 @@
 
   pks = with pkgs; [
     # keep-sorted start
+
     _86box-with-roms
     angryipscanner
     antares
@@ -88,7 +89,6 @@
     effitask
     # esp-idf-full
     esptool
-    # f1viewer
     file-roller
     filezilla
     flamp
@@ -214,6 +214,7 @@
     wine-wayland
     wiremix
     wl-clipboard
+    wvkbd
     xdg-utils
     xdgmenumaker
     xdiskusage
