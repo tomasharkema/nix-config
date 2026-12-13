@@ -531,15 +531,15 @@ in {
 
               # For example, with 2 workspaces + 1 empty, indices 3, 4, 5 and so on
               # will all refer to the 3rd workspace.
-              "Mod+1".action = focus-workspace 1;
-              "Mod+2".action = focus-workspace 2;
-              "Mod+3".action = focus-workspace 3;
-              "Mod+4".action = focus-workspace 4;
-              "Mod+5".action = focus-workspace 5;
-              "Mod+6".action = focus-workspace 6;
-              "Mod+7".action = focus-workspace 7;
-              "Mod+8".action = focus-workspace 8;
-              "Mod+9".action = focus-workspace 9;
+              # "Mod+1".action = focus-workspace 1;
+              # "Mod+2".action = focus-workspace 2;
+              # "Mod+3".action = focus-workspace 3;
+              # "Mod+4".action = focus-workspace 4;
+              # "Mod+5".action = focus-workspace 5;
+              # "Mod+6".action = focus-workspace 6;
+              # "Mod+7".action = focus-workspace 7;
+              # "Mod+8".action = focus-workspace 8;
+              # "Mod+9".action = focus-workspace 9;
               # "Mod+Ctrl+1".action = move-column-to-index 1;
               # "Mod+Ctrl+2".action = move-column-to-index 2;
               # "Mod+Ctrl+3".action = move-column-to-index 3;
