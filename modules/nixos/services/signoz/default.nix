@@ -10,7 +10,7 @@ in {
     enable = lib.mkEnableOption "signoz";
   };
 
-  config = lib.mkIf cfg.enable {
+  config = lib.mkIf (cfg.enable && false) {
     boot.kernel.sysctl."kernel.task_delayacct" = 1;
 
     services = {

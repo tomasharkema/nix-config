@@ -765,7 +765,7 @@ in {
       enableRedistributableFirmware = lib.mkDefault true;
       firmware = [pkgs.wireless-regdb];
 
-      sensor.hddtemp = lib.mkIf (pkgs.stdenvNoCC.hostPlatform.isx86_64) {
+      sensor.hddtemp = lib.mkIf (pkgs.stdenvNoCC.hostPlatform.isx86_64 && false) {
         enable = true;
         drives = ["/dev/disk/by-path/*"];
       };
@@ -773,15 +773,11 @@ in {
       # mcelog.enable = true;
       # rasdaemon.enable = true;
 
-      usbStorage.manageShutdown = true;
+      # usbStorage.manageShutdown = true;
     };
 
     networking = {
       firewall = {
-        enable = lib.mkDefault true;
-      };
-
-      wireless = {
         enable = lib.mkDefault true;
       };
 

@@ -181,8 +181,8 @@
         };
       };
 
-      sonarr.enable = true;
-      jackett.enable = true;
+      #sonarr.enable = true;
+      #jackett.enable = true;
 
       snowflake-proxy = lib.mkIf false {
         enable = true;

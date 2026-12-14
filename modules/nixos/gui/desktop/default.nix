@@ -257,6 +257,10 @@ in {
       pkgs.xdg-desktop-portal-gtk
     ];
 
+    networking.wireless = {
+      enable = lib.mkDefault true;
+    };
+
     apps = {
       firefox.enable = true;
       gpsd.enable = true;
