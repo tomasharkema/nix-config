@@ -30,7 +30,6 @@ in {
         binwalk
         bmc-tools
         bmon
-        bridge-utils
         caligula
         castnow
         catt
