@@ -1,0 +1,67 @@
+[
+  {
+    "pname": "Microsoft.AspNetCore.App.Ref",
+    "version": "3.1.10",
+    "hash": "sha256-51D1XkqFMPHJzOmt1HQ0Bf1n9K0auwEyxTJuqA/8xHY="
+  },
+  {
+    "pname": "Microsoft.NETCore.App.Host.linux-x64",
+    "version": "3.1.32",
+    "hash": "sha256-ajR6pZv0zuzWDyxEnWtAuhasV5biV5lvweEbefTISiM="
+  },
+  {
+    "pname": "Microsoft.NETCore.App.Ref",
+    "version": "3.1.0",
+    "hash": "sha256-nuAvHwmJ2s3Ob1qNDH1+uV3awOZaWlaV3FenTmPUWyM="
+  },
+  {
+    "pname": "Microsoft.NETCore.Platforms",
+    "version": "3.1.0",
+    "hash": "sha256-cnygditsEaU86bnYtIthNMymAHqaT/sf9Gjykhzqgb0="
+  },
+  {
+    "pname": "Microsoft.Win32.Registry",
+    "version": "4.7.0",
+    "hash": "sha256-+jWCwRqU/J/jLdQKDFm93WfIDrDMXMJ984UevaQMoi8="
+  },
+  {
+    "pname": "runtime.linux-arm.runtime.native.System.IO.Ports",
+    "version": "4.7.0",
+    "hash": "sha256-n89l+74O9gbIyhkNqx25UKX6AVj7wYb3SS1VixlNfhA="
+  },
+  {
+    "pname": "runtime.linux-arm64.runtime.native.System.IO.Ports",
+    "version": "4.7.0",
+    "hash": "sha256-aplgonM9kp1xoS8unRzEmmEhIjao/LkZubUnWMdJaaU="
+  },
+  {
+    "pname": "runtime.linux-x64.runtime.native.System.IO.Ports",
+    "version": "4.7.0",
+    "hash": "sha256-ppXoQOQmTPAM4/jZaCeYcVmjBKJbR260dykaoSGUMl4="
+  },
+  {
+    "pname": "runtime.native.System.IO.Ports",
+    "version": "4.7.0",
+    "hash": "sha256-qGmLFRJQokJ7LL8SN9iM5fsqRTcBZM8WGt0GHEQDVd0="
+  },
+  {
+    "pname": "runtime.osx-x64.runtime.native.System.IO.Ports",
+    "version": "4.7.0",
+    "hash": "sha256-WyuG2WiSlRO5U42B+euvIXoQnlW9MD+IfGdob2Aa1NM="
+  },
+  {
+    "pname": "System.IO.Ports",
+    "version": "4.7.0",
+    "hash": "sha256-WSsmrXFZtRgUWproA0SBE4+BKZj0vFDDR2RdqPIJU3M="
+  },
+  {
+    "pname": "System.Security.AccessControl",
+    "version": "4.7.0",
+    "hash": "sha256-/9ZCPIHLdhzq7OW4UKqTsR0O93jjHd6BRG1SRwgHE1g="
+  },
+  {
+    "pname": "System.Security.Principal.Windows",
+    "version": "4.7.0",
+    "hash": "sha256-rWBM2U8Kq3rEdaa1MPZSYOOkbtMGgWyB8iPrpIqmpqg="
+  }
+]
