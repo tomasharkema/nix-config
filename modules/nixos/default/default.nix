@@ -306,7 +306,7 @@ in {
       earlyoom.enableNotifications = true;
       # locate.enable = true;
 
-      envfs.enable = true;
+      # envfs.enable = true;
       lvm = {
         enable = true;
         dmeventd.enable = true;
