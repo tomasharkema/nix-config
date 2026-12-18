@@ -7,12 +7,16 @@
   pkg-config,
   cjson,
   soapysdr-with-plugins,
+  soapysdr,
   libacars,
   sdrplay,
+  airspy,
+  rtl-sdr,
+  libsndfile,
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "acarsdec";
-  version = "4.6";
+  version = "4.7";
   __structuredAttrs = true;
   strictDeps = true;
 
@@ -20,7 +24,7 @@ stdenv.mkDerivation (finalAttrs: {
     owner = "f00b4r0";
     repo = "acarsdec";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-ehjT+ZBe5Jtpri7cNALXmWtfKhhtX0G2Hbbucm/C8jE=";
+    hash = "sha256-9dDzBe2wNvHqI639C6LVGze/Ta3A2sod1Vlu/DHyjUk=";
   };
 
   nativeBuildInputs = [
@@ -31,8 +35,12 @@ stdenv.mkDerivation (finalAttrs: {
   buildInputs = [
     cjson
     soapysdr-with-plugins
+    # soapysdr
+    airspy
     libacars
-    sdrplay
+    # sdrplay
+    rtl-sdr
+    libsndfile
   ];
 
   passthru.updateScript = nix-update-script {};
