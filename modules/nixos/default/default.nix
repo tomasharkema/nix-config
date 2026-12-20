@@ -279,26 +279,34 @@ in {
       cockpit.enable = lib.mkDefault true;
     };
 
-    users.groups = let
-      groupMembers = [
-        "root"
-        "tomas"
-      ];
-    in {
-      logindev = {
-        members = groupMembers;
+    users = {
+      users.uuidd = {
+        group = "uuidd";
+        isSystemUser = true;
       };
-      ftdi = {
-        members = groupMembers;
-      };
-      spi = {
-        members = groupMembers;
-      };
-      gpio = {
-        members = groupMembers;
+      groups = let
+        groupMembers = [
+          "root"
+          "tomas"
+        ];
+      in {
+        logindev = {
+          members = groupMembers;
+        };
+        ftdi = {
+          members = groupMembers;
+        };
+        spi = {
+          members = groupMembers;
+        };
+        gpio = {
+          members = groupMembers;
+        };
+        uuidd = {
+          members = groupMembers;
+        };
       };
     };
-
     # proxy-services.enable = lib.mkDefault true;
 
     services = {
