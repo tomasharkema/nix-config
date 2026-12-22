@@ -280,10 +280,6 @@ in {
     };
 
     users = {
-      users.uuidd = {
-        group = "uuidd";
-        isSystemUser = true;
-      };
       groups = let
         groupMembers = [
           "root"
@@ -302,7 +298,7 @@ in {
         gpio = {
           members = groupMembers;
         };
-        uuidd = {
+        plugdev = {
           members = groupMembers;
         };
       };
