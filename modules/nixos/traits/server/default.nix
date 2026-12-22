@@ -96,6 +96,7 @@ in {
       initrd = {
         network = {
           enable = true;
+          flushBeforeStage2 = true;
           ssh.enable = true;
         };
       };
