@@ -37,9 +37,9 @@ in {
         userDataDir = "/var/lib/openvscode-server/user";
       };
 
-      # vscode-server = {
-      #   enable = true;
-      # };
+      vscode-server = {
+        enable = true;
+      };
 
       udp514-journal = {
         enable = true;

@@ -150,7 +150,7 @@
             optnix.nixosModules.optnix
             lanzaboote.nixosModules.lanzaboote
             # lanzaboote.nixosModules.uki
-            # vscode-server.nixosModules.default
+            vscode-server.nixosModules.default
             niri.nixosModules.niri
             # home-manager.nixosModules.home-manager
             agenix.nixosModules.default
@@ -160,8 +160,6 @@
             # nix-gaming.nixosModules.wine
             # nix-gaming.nixosModules.platformOptimizations
             # walker.nixosModules.default
-
-            # vscode-server.nixosModules.default
             nvidia-vgpu-nixos.nixosModules.host
             # nixos-service.nixosModules.nixos-service
             # nix-virt.nixosModules.default
@@ -692,10 +690,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # vscode-server = {
-    #   url = "github:nix-community/nixos-vscode-server";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
+    vscode-server = {
+      url = "github:nix-community/nixos-vscode-server";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     # nixos-raspberrypi = {
     #   url = "github:nvmd/nixos-raspberrypi/954a04d04919f898649c21800af28af1d8aa4565";

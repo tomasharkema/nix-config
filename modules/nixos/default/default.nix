@@ -309,7 +309,6 @@ in {
       # geoipupdate.enable = true;
       earlyoom.enableNotifications = true;
       # locate.enable = true;
-
       # envfs.enable = true;
       lvm = {
         enable = true;
