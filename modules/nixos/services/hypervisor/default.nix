@@ -195,9 +195,9 @@ in {
       );
     };
 
-    programs = {
-      mdevctl.enable = true;
-    };
+    # programs = {
+    #   mdevctl.enable = true;
+    # };
 
     virtualisation = {
       incus = lib.mkIf (cfg.incus.enable) {

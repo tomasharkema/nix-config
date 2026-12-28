@@ -125,7 +125,7 @@ in {
         jnettop
         kitty
         kitty.terminfo
-        kmon
+        # kmon
         lazydocker
         lazyhetzner
         lazyworktree
