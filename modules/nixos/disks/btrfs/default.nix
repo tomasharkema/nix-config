@@ -217,8 +217,8 @@ in {
 
     environment.systemPackages = with pkgs; [
       btdu
-      snapper
-      snapper-gui
+      # snapper
+      # snapper-gui
       btrfs-assistant
       btrfs-snap
       btrfs-progs
