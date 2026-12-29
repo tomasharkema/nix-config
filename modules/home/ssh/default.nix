@@ -34,7 +34,7 @@
       };
 
       matchBlocks = {
-        "allNonSSH1p" = lib.mkIf (!pkgs.stdenvNoCC.isDarwin && osConfig.apps._1password.gui.enable) {
+        "allNonSSH1p" = lib.mkIf (!pkgs.stdenvNoCC.hostPlatform.isDarwin && osConfig.apps._1password.gui.enable) {
           host = "*";
           match = "host * exec \"test -z $SSH_TTY\"";
           identityAgent = "${config.home.homeDirectory}/.1password/agent.sock";
@@ -44,7 +44,7 @@
           #   else "${pkgs.yubico-piv-tool}/lib/libykcs11.so";
           forwardAgent = true;
         };
-        "allNonSSHTPM" = lib.mkIf (!pkgs.stdenvNoCC.isDarwin && true) {
+        "allNonSSHTPM" = lib.mkIf (!pkgs.stdenvNoCC.hostPlatform.isDarwin && true) {
           host = "*";
           match = "host * exec \"test -z $SSH_TTY\"";
           identityAgent = "/run/user/1000/ssh-tpm-agent.sock";

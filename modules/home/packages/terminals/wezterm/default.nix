@@ -12,7 +12,7 @@
     leaveDotGit = true;
   };
 in {
-  config = {
+  config = lib.mkIf pkgs.stdenvNoCC.hostPlatform.isLinux {
     programs.wezterm = {
       enable = true;
       enableZshIntegration = true;

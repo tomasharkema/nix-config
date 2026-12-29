@@ -26,12 +26,7 @@ rustPlatform.buildRustPackage rec {
     pkg-config
   ];
 
-  buildInputs =
-    [systemd]
-    ++ (lib.optionals stdenv.isDarwin [
-      # darwin.apple_sdk.frameworks.CoreFoundation
-      # darwin.apple_sdk.frameworks.CoreServices
-    ]);
+  buildInputs = [systemd];
 
   meta = with lib; {
     description = "A Prometheus exporter for systemd-journald";

@@ -6,7 +6,7 @@
 }: let
   writeINI = p: lib.generators.toINI {} p;
 in {
-  config = {
+  config = lib.mkIf pkgs.stdenvNoCC.hostPlatform.isLinux {
     home.packages = with pkgs; [
       qmk
     ];
