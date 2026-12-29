@@ -103,6 +103,7 @@ in {
         "itermbrowserplugin"
         "jetbrains-toolbox"
         "kdenlive"
+        "ladybird"
         "launchcontrol"
         "macdirstat"
         "mactoy"
