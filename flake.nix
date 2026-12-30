@@ -339,6 +339,7 @@
       "https://nixos-raspberrypi.cachix.org"
       "https://cache.nixos-cuda.org"
       "https://cache.flox.dev"
+      "https://wezterm.cachix.org"
     ];
 
     extra-trusted-public-keys = [
@@ -363,6 +364,7 @@
       "nyx-cache.chaotic.cx:dJxTrgMC3V3cFfyIiBQDQorG6k1LsqurH/srpMSq7qk="
       "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
       "flox-cache-public-1:7F4OyH7ZCnFhcze3fJdfyXYLQw/aV7GEed86nQ7IsOs="
+      "wezterm.cachix.org-1:kAbhjYUC9qvblTE+s7S+kl5XM1zVa4skO+E/1IDWdH0="
     ];
 
     # allow-import-from-derivation = true;
@@ -808,9 +810,15 @@
       url = "github:t4t5/owly";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
     # nix-monitor = {
     #   url = "github:antonjah/nix-monitor";
     #   inputs.nixpkgs.follows = "nixpkgs";
     # };
+
+    wezterm = {
+      url = "github:wezterm/wezterm?dir=nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 }

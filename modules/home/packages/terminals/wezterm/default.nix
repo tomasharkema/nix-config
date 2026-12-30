@@ -3,16 +3,8 @@
   lib,
   config,
   ...
-}: let
-  weztermStatus = pkgs.fetchFromGitHub {
-    owner = "yriveiro";
-    repo = "wezterm-status";
-    rev = "main";
-    sha256 = "sha256-9rpuefkcBDgmExIbintzwfMEhKhQDhjQN8fafZLITQ0=";
-    leaveDotGit = true;
-  };
-in {
-  config = lib.mkIf pkgs.stdenvNoCC.hostPlatform.isLinux {
+}: {
+  config = {
     programs.wezterm = {
       enable = true;
       enableZshIntegration = true;

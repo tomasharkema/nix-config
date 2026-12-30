@@ -52,8 +52,8 @@ in {
       ])
       ++ (with pkgs.custom; [
         # keep-sorted start
+        acarsdec
         maclaunch
-        # rust-conn
         tailscale-tui
         # keep-sorted end
       ])
